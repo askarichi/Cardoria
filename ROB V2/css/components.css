@@ -1,0 +1,977 @@
+/* ============================================
+   UI COMPONENTS
+   ============================================ */
+
+/* Buttons */
+.game-btn {
+    background: linear-gradient(180deg, #8b5a2b, #5c3d1e);
+    border: 2px solid #daa520;
+    color: #ffd700;
+    text-shadow: 1px 1px 2px #000;
+    transition: all 0.2s;
+    font-family: 'Cinzel', serif;
+}
+
+.game-btn:hover {
+    background: linear-gradient(180deg, #a06830, #6d4a25);
+    box-shadow: 0 0 15px rgba(218, 165, 32, 0.5);
+}
+
+.game-btn:active {
+    transform: scale(0.95);
+}
+
+.game-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.game-btn-primary {
+    background: linear-gradient(180deg, #daa520, #8b4513);
+    border: 2px solid #ffd700;
+}
+
+.game-btn-primary:hover {
+    background: linear-gradient(180deg, #ffd700, #b8860b);
+}
+
+.game-btn-green {
+    background: linear-gradient(180deg, #22c55e, #16a34a);
+    border: 2px solid #4ade80;
+    color: #fff;
+    text-shadow: 1px 1px 2px #000;
+    transition: all 0.2s;
+    font-family: 'Cinzel', serif;
+}
+
+.game-btn-green:hover {
+    background: linear-gradient(180deg, #4ade80, #22c55e);
+    box-shadow: 0 0 15px rgba(34, 197, 94, 0.5);
+}
+
+.game-btn-green:active {
+    transform: scale(0.95);
+}
+
+.game-btn-green:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.game-btn-purple {
+    background: linear-gradient(180deg, #a855f7, #7c3aed);
+    border: 2px solid #c084fc;
+}
+
+.game-btn-purple:hover {
+    background: linear-gradient(180deg, #c084fc, #a855f7);
+}
+
+.game-btn-red {
+    background: linear-gradient(180deg, #dc2626, #991b1b);
+    border: 2px solid #f87171;
+}
+
+.game-btn-red:hover {
+    background: linear-gradient(180deg, #f87171, #dc2626);
+}
+
+.game-btn-blue {
+    background: linear-gradient(180deg, #3b82f6, #1d4ed8);
+    border: 2px solid #60a5fa;
+    color: #fff;
+    text-shadow: 1px 1px 2px #000;
+    transition: all 0.2s;
+    font-family: 'Cinzel', serif;
+}
+
+.game-btn-blue:hover {
+    background: linear-gradient(180deg, #60a5fa, #3b82f6);
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+.game-btn-blue:active {
+    transform: scale(0.95);
+}
+
+/* Language Buttons */
+.lang-btn {
+    background: rgba(0,0,0,0.5);
+    border-color: rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.7);
+}
+
+.lang-btn:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.5);
+}
+
+.lang-btn.active {
+    background: linear-gradient(180deg, #daa520, #8b4513);
+    border-color: #ffd700;
+    color: white;
+    box-shadow: 0 0 15px rgba(218, 165, 32, 0.5);
+}
+
+/* Menu Items */
+.menu-item {
+    background: linear-gradient(180deg, rgba(139,69,19,0.8), rgba(92,61,30,0.9));
+    border: 1px solid rgba(218,165,32,0.5);
+    transition: all 0.3s;
+}
+
+.menu-item:hover {
+    background: linear-gradient(180deg, rgba(160,104,48,0.9), rgba(109,74,37,0.95));
+    border-color: #ffd700;
+    transform: translateX(5px);
+}
+
+/* Progress Bars */
+.progress-bar {
+    background: linear-gradient(90deg, #4a9eff, #00d4ff);
+    box-shadow: 0 0 10px rgba(74, 158, 255, 0.5);
+    transition: width 0.5s ease;
+}
+
+.hp-bar {
+    background: linear-gradient(90deg, #22c55e, #4ade80);
+}
+
+.exp-bar {
+    background: linear-gradient(90deg, #a855f7, #d946ef);
+}
+
+.stamina-bar {
+    background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+/* Navigation */
+.nav-btn {
+    transition: all 0.2s;
+    color: #888;
+}
+
+.nav-btn.active {
+    color: #ffd700;
+    background: rgba(218, 165, 32, 0.2);
+}
+
+.nav-btn:hover {
+    color: #daa520;
+}
+
+/* Tab Buttons */
+.tab-btn {
+    transition: all 0.2s;
+    padding: 8px 16px;
+    border-radius: 8px;
+    background: rgba(0,0,0,0.3);
+    color: #888;
+}
+
+.tab-btn.active {
+    background: linear-gradient(180deg, #daa520, #8b4513);
+    color: #fff;
+}
+
+/* Filter Buttons */
+.filter-btn {
+    transition: all 0.2s;
+    border: 1px solid transparent;
+}
+
+.filter-btn:hover:not(:disabled) {
+    transform: scale(1.05);
+}
+
+.filter-btn:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+.filter-btn:disabled {
+    cursor: not-allowed;
+}
+
+/* Guild Banner */
+.guild-banner {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+}
+
+/* Spinner */
+.spinner {
+    border: 4px solid rgba(255,215,0,0.3);
+    border-top: 4px solid #ffd700;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+}
+
+/* Currency Display */
+.currency-display {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    background: rgba(0,0,0,0.3);
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.currency-gems {
+    color: #60a5fa;
+}
+
+.currency-gold {
+    color: #fbbf24;
+}
+
+/* Tooltips */
+.tooltip {
+    position: relative;
+}
+
+.tooltip::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4px 8px;
+    background: rgba(0,0,0,0.9);
+    color: #fff;
+    font-size: 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+}
+
+.tooltip:hover::after {
+    opacity: 1;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.3);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #8b5a2b;
+    border-radius: 2px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a06830;
+}
+
+/* Deck Card Slots */
+.deck-card-slot {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.deck-card-slot:hover {
+    transform: scale(1.05);
+}
+
+.deck-card-slot:active {
+    transform: scale(0.95);
+}
+
+.deck-card-remove {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    border: 2px solid #fca5a5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+
+.deck-card-number {
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, #374151, #1f2937);
+    border: 2px solid #6b7280;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+
+/* Available Card Slots */
+.available-card-slot {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.available-card-slot:hover:not(.disabled) {
+    transform: scale(1.05);
+}
+
+.available-card-slot:active:not(.disabled) {
+    transform: scale(0.95);
+}
+
+.available-card-slot.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.available-card-slot.realm-match {
+    border-radius: 12px;
+    box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.5);
+}
+
+.realm-match-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 18px;
+    height: 18px;
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    z-index: 10;
+}
+
+.other-deck-badge {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(59, 130, 246, 0.9);
+    font-size: 8px;
+    text-align: center;
+    padding: 2px 0;
+    border-radius: 8px 8px 0 0;
+    color: white;
+    font-weight: bold;
+    z-index: 10;
+}
+
+/* ============================================
+   DAILY REWARDS CALENDAR
+   ============================================ */
+
+.daily-reward-popup {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.daily-header {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.streak-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+    color: white;
+    padding: 4px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+/* 15-day calendar grid (5 columns x 3 rows) */
+.calendar-grid-15 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.calendar-grid-15 .calendar-day {
+    animation: fadeIn 0.3s ease-out forwards;
+    opacity: 0;
+}
+
+/* Claim button animation */
+.claim-btn {
+    position: relative;
+    overflow: hidden;
+    animation: pulse 2s infinite;
+}
+
+.claim-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    animation: shine 2s infinite;
+}
+
+@keyframes shine {
+    0% { left: -100%; }
+    50%, 100% { left: 100%; }
+}
+
+/* Today's reward special styling */
+.today-reward-section.special-day {
+    background: linear-gradient(135deg, #4c1d95, #7c3aed) !important;
+    border-color: #a855f7 !important;
+    animation: glow 2s infinite;
+}
+
+.today-reward-display .reward-desc {
+    font-size: 10px;
+    color: #9ca3af;
+    margin-top: 2px;
+}
+
+/* Reward progress section */
+.reward-progress {
+    margin-top: 12px;
+    text-align: center;
+}
+
+.reward-progress .progress-text {
+    font-size: 11px;
+    color: #9ca3af;
+    margin-bottom: 6px;
+}
+
+.reward-progress .progress-bar-container {
+    height: 8px;
+    background: #374151;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.reward-progress .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #fbbf24, #f59e0b);
+    border-radius: 4px;
+    transition: width 0.5s ease;
+}
+
+.reward-progress .next-special {
+    font-size: 10px;
+    color: #a855f7;
+    margin-top: 6px;
+}
+
+.calendar-day {
+    background: linear-gradient(135deg, #1f2937, #111827);
+    border: 2px solid #374151;
+    border-radius: 10px;
+    padding: 8px 4px;
+    text-align: center;
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+.calendar-day .day-number {
+    font-size: 9px;
+    color: #6b7280;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+.calendar-day .day-icon {
+    font-size: 20px;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.calendar-day .day-reward {
+    font-size: 8px;
+    color: #9ca3af;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 500;
+}
+
+.calendar-day.claimed {
+    background: linear-gradient(135deg, #065f46, #064e3b);
+    border-color: #10b981;
+    transform: scale(0.95);
+}
+
+.calendar-day.claimed .day-icon {
+    color: #10b981;
+}
+
+.calendar-day.claimed .day-number {
+    color: #10b981;
+}
+
+.calendar-day.today {
+    background: linear-gradient(135deg, #b45309, #92400e);
+    border-color: #fbbf24;
+    box-shadow: 0 0 15px rgba(251, 191, 36, 0.6);
+    animation: todayPulse 2s ease-in-out infinite;
+    transform: scale(1.05);
+}
+
+@keyframes todayPulse {
+    0%, 100% { 
+        box-shadow: 0 0 15px rgba(251, 191, 36, 0.6);
+        transform: scale(1.05);
+    }
+    50% { 
+        box-shadow: 0 0 25px rgba(251, 191, 36, 0.9);
+        transform: scale(1.08);
+    }
+}
+
+.calendar-day.today .day-number {
+    color: #fbbf24;
+}
+
+.calendar-day.today .day-reward {
+    color: #fcd34d;
+}
+
+.calendar-day.locked {
+    opacity: 0.35;
+    filter: grayscale(0.5);
+}
+
+.calendar-day.special {
+    border-color: #a855f7;
+    background: linear-gradient(135deg, #581c87, #3b0764);
+    position: relative;
+}
+
+.calendar-day.special::after {
+    content: '⭐';
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    font-size: 12px;
+}
+
+.calendar-day.special .day-reward {
+    color: #c084fc;
+    font-weight: bold;
+}
+
+.calendar-day.special.today {
+    border-color: #fbbf24;
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.7), 0 0 30px rgba(251, 191, 36, 0.4);
+    animation: specialTodayPulse 2s ease-in-out infinite;
+}
+
+@keyframes specialTodayPulse {
+    0%, 100% { 
+        box-shadow: 0 0 20px rgba(168, 85, 247, 0.7), 0 0 30px rgba(251, 191, 36, 0.4);
+        transform: scale(1.05);
+    }
+    50% { 
+        box-shadow: 0 0 35px rgba(168, 85, 247, 0.9), 0 0 45px rgba(251, 191, 36, 0.6);
+        transform: scale(1.1);
+    }
+}
+
+.today-reward-section {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    border: 2px solid #fbbf24;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.today-reward-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(251,191,36,0.1) 0%, transparent 50%);
+    animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.today-reward-label {
+    font-size: 11px;
+    color: #fbbf24;
+    margin-bottom: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.today-reward-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    position: relative;
+}
+
+.today-reward-display .reward-icon {
+    font-size: 42px;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+}
+
+.today-reward-display .reward-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    text-align: left;
+}
+
+.today-reward-display.legendary {
+    animation: legendaryGlow 2s ease-in-out infinite;
+}
+
+@keyframes legendaryGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 10px rgba(168, 85, 247, 0.5));
+    }
+    50% {
+        filter: drop-shadow(0 0 25px rgba(168, 85, 247, 0.9));
+    }
+}
+
+.today-reward-display.legendary .reward-icon {
+    animation: float 2s ease-in-out infinite;
+}
+
+.today-reward-display.legendary .reward-name {
+    color: #c084fc;
+    text-shadow: 0 0 15px #a855f7;
+}
+
+/* ============================================
+   CLAN INVITATIONS
+   ============================================ */
+
+.invitation-notification {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    border: 1px solid #a855f7;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+    animation: slideUp 0.3s ease-out;
+}
+
+.invitation-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.invitation-icon {
+    font-size: 24px;
+}
+
+.invitation-title {
+    font-weight: bold;
+    color: #a855f7;
+}
+
+.invitation-message {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 12px;
+}
+
+.invitation-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.invitation-actions button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.clan-role-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    margin-left: 4px;
+}
+
+.clan-role-badge.owner {
+    background: linear-gradient(135deg, #fbbf24, #d97706);
+    color: #000;
+}
+
+.clan-role-badge.general {
+    background: linear-gradient(135deg, #60a5fa, #3b82f6);
+    color: #fff;
+}
+
+.clan-role-badge.member {
+    background: #374151;
+    color: #9ca3af;
+}
+
+/* Clan Application/Invitation Styles */
+.application-card {
+    background: linear-gradient(135deg, #1f2937, #111827);
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.application-card:hover {
+    border-color: rgba(168, 85, 247, 0.6);
+}
+
+.invitation-banner {
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(251, 191, 36, 0.1));
+    border: 1px solid rgba(168, 85, 247, 0.5);
+    border-radius: 12px;
+    padding: 12px;
+    animation: pulse 2s infinite;
+}
+
+.application-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    background: #ef4444;
+    color: white;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 0 6px;
+    margin-left: 4px;
+}
+
+.today-reward-section {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    border: 2px solid #fbbf24;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.today-reward-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(251,191,36,0.1) 0%, transparent 50%);
+    animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.today-reward-label {
+    font-size: 11px;
+    color: #fbbf24;
+    margin-bottom: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    position: relative;
+}
+
+.today-reward-display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    position: relative;
+}
+
+.today-reward-display .reward-icon {
+    font-size: 42px;
+    filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+}
+
+.today-reward-display .reward-name {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    text-align: left;
+}
+
+.today-reward-display.legendary {
+    animation: legendaryGlow 2s ease-in-out infinite;
+}
+
+@keyframes legendaryGlow {
+    0%, 100% {
+        filter: drop-shadow(0 0 10px rgba(168, 85, 247, 0.5));
+    }
+    50% {
+        filter: drop-shadow(0 0 25px rgba(168, 85, 247, 0.9));
+    }
+}
+
+.today-reward-display.legendary .reward-icon {
+    animation: float 2s ease-in-out infinite;
+}
+
+.today-reward-display.legendary .reward-name {
+    color: #c084fc;
+    text-shadow: 0 0 15px #a855f7;
+}
+
+/* ============================================
+   CLAN INVITATIONS
+   ============================================ */
+
+.invitation-notification {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    border: 1px solid #a855f7;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+    animation: slideUp 0.3s ease-out;
+}
+
+.invitation-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.invitation-icon {
+    font-size: 24px;
+}
+
+.invitation-title {
+    font-weight: bold;
+    color: #a855f7;
+}
+
+.invitation-message {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 12px;
+}
+
+.invitation-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.invitation-actions button {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.clan-role-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    margin-left: 4px;
+}
+
+.clan-role-badge.owner {
+    background: linear-gradient(135deg, #fbbf24, #d97706);
+    color: #000;
+}
+
+.clan-role-badge.general {
+    background: linear-gradient(135deg, #60a5fa, #3b82f6);
+    color: #fff;
+}
+
+.clan-role-badge.member {
+    background: #374151;
+    color: #9ca3af;
+}
+
+/* Clan Application/Invitation Styles */
+.application-card {
+    background: linear-gradient(135deg, #1f2937, #111827);
+    border: 1px solid rgba(168, 85, 247, 0.3);
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.application-card:hover {
+    border-color: rgba(168, 85, 247, 0.6);
+}
+
+.invitation-banner {
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.2), rgba(251, 191, 36, 0.1));
+    border: 1px solid rgba(168, 85, 247, 0.5);
+    border-radius: 12px;
+    padding: 12px;
+    animation: pulse 2s infinite;
+}
+
+.application-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    background: #ef4444;
+    color: white;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 0 6px;
+    margin-left: 4px;
+}

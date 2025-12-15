@@ -1,0 +1,308 @@
+/* ============================================
+   CARD STYLES
+   ============================================ */
+
+/* Base Card Container */
+.card {
+    position: relative;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    flex-shrink: 0;
+}
+
+.card:hover {
+    transform: translateY(-2px) scale(1.02);
+}
+
+.card:active {
+    transform: scale(0.98);
+}
+
+.card.selected {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ffd700;
+}
+
+/* Card Sizes */
+.card-small {
+    width: 70px;
+    height: 100px;
+}
+
+.card-normal {
+    width: 100px;
+    height: 140px;
+}
+
+.card-large {
+    width: 140px;
+    height: 195px;
+}
+
+/* Card Display (visible card face) */
+.card-display {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.card-display::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.card:hover .card-display::before {
+    left: 150%;
+}
+
+/* Card Header (stars + evo circles) */
+.card-header {
+    width: 100%;
+    text-align: center;
+}
+
+/* Card Image/Icon */
+.card-image {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+}
+
+/* Card Info */
+.card-info {
+    width: 100%;
+    text-align: center;
+}
+
+.card-name {
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 0 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+.card-stats {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 2px;
+}
+
+.stat-atk {
+    color: #f87171;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+.stat-def {
+    color: #60a5fa;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+}
+
+/* Realm Badge */
+.card-realm-badge {
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    opacity: 0.8;
+}
+
+/* Rarity Backgrounds */
+.rarity-N {
+    border-color: #6b7280;
+    background: linear-gradient(145deg, #374151 0%, #4b5563 40%, #374151 100%);
+}
+
+.rarity-R {
+    border-color: #3b82f6;
+    background: linear-gradient(145deg, #1e3a5f 0%, #2563eb 40%, #1e3a5f 100%);
+}
+
+.rarity-SR {
+    border-color: #a855f7;
+    background: linear-gradient(145deg, #4c1d95 0%, #7c3aed 40%, #4c1d95 100%);
+}
+
+.rarity-SSR {
+    border-color: #fbbf24;
+    background: linear-gradient(145deg, #78350f 0%, #d97706 40%, #78350f 100%);
+}
+
+.rarity-UR {
+    border-color: #ef4444;
+    background: linear-gradient(145deg, #7f1d1d 0%, #dc2626 30%, #f97316 60%, #7f1d1d 100%);
+}
+
+/* Star Display */
+.stars-container {
+    display: flex;
+    justify-content: center;
+    gap: 1px;
+    line-height: 1;
+}
+
+.star {
+    color: #fbbf24;
+    text-shadow: 0 0 4px rgba(251, 191, 36, 0.6);
+}
+
+.star.empty {
+    color: #374151;
+    text-shadow: none;
+    opacity: 0.5;
+}
+
+.star.filled {
+    animation: starPulse 2s ease-in-out infinite;
+}
+
+/* Star sizes based on card size */
+.card-small .star { font-size: 8px; }
+.card-normal .star { font-size: 10px; }
+.card-large .star { font-size: 14px; }
+
+/* Evolution Circles */
+.evolution-circles {
+    display: flex;
+    justify-content: center;
+    gap: 3px;
+    margin-top: 3px;
+}
+
+.evo-circle {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 1.5px solid #4b5563;
+    background: rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+.evo-circle.filled {
+    background: linear-gradient(135deg, #fbbf24, #f59e0b);
+    border-color: #fbbf24;
+    box-shadow: 0 0 6px rgba(251, 191, 36, 0.6);
+}
+
+.evo-circle.large {
+    width: 12px;
+    height: 12px;
+    border-width: 2px;
+}
+
+/* Card size adjustments for evo circles */
+.card-small .evo-circle { width: 6px; height: 6px; }
+.card-normal .evo-circle { width: 8px; height: 8px; }
+.card-large .evo-circle { width: 10px; height: 10px; }
+
+/* Card Glow Effects */
+.card-glow-ssr {
+    animation: cardGlowSSR 2s ease-in-out infinite;
+}
+
+.card-glow-ur {
+    animation: cardGlowUR 1.5s ease-in-out infinite;
+}
+
+@keyframes cardGlowSSR {
+    0%, 100% { box-shadow: 0 0 10px rgba(251, 191, 36, 0.5), 0 4px 8px rgba(0,0,0,0.4); }
+    50% { box-shadow: 0 0 25px rgba(251, 191, 36, 0.8), 0 4px 8px rgba(0,0,0,0.4); }
+}
+
+@keyframes cardGlowUR {
+    0%, 100% { box-shadow: 0 0 15px rgba(239, 68, 68, 0.6), 0 4px 8px rgba(0,0,0,0.4); }
+    50% { box-shadow: 0 0 35px rgba(239, 68, 68, 0.9), 0 0 50px rgba(249, 115, 22, 0.4), 0 4px 8px rgba(0,0,0,0.4); }
+}
+
+/* Card Grid */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(75px, 1fr));
+    gap: 10px;
+    justify-items: center;
+    padding: 4px;
+}
+
+.card-grid.large-cards {
+    grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+}
+
+/* Deck Display */
+.deck-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+    min-height: 110px;
+    padding: 8px;
+}
+
+/* Summon Animation Specific Styles */
+.summon-card-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Card flip for summons */
+.card-flip-container {
+    perspective: 1000px;
+}
+
+.card-flip-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.card-flip-inner.flipped {
+    transform: rotateY(180deg);
+}
+
+.card-flip-front,
+.card-flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+}
+
+.card-flip-back {
+    background: linear-gradient(135deg, #1f2937 0%, #374151 50%, #1f2937 100%);
+    border: 2px solid #6b7280;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-flip-back::after {
+    content: '?';
+    font-size: 2rem;
+    color: #9ca3af;
+}
+
+.card-flip-front {
+    transform: rotateY(180deg);
+}
